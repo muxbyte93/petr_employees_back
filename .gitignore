@@ -2,4 +2,13 @@
 node_modules
 
 *.sqlite
- 
+
+.env
+.env.*
+!.env.example
+/database.sqlite
+/database.sqlite-*
+/node_modules/
+*.log
+
+!/fixtures/demo.sqlite
